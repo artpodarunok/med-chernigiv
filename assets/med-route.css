@@ -1,0 +1,14 @@
+#route.med-route{padding:clamp(40px,7vw,96px) 0;scroll-margin-top:90px;color:#fff8e9}
+.med-route__card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,52px);align-items:stretch;border:1px solid #806027;border-radius:30px;padding:clamp(20px,4vw,48px);background:radial-gradient(ellipse at 0% 0%,#332816 0%,#201a10 42%,#19160f 75%)}
+.med-route__tag{display:block;color:#ffce64;font-size:.875rem;font-weight:700}
+.med-route h2{margin:.35rem 0 1rem;font-size:clamp(2rem,5vw,3.35rem);font-weight:800;line-height:1.08}
+.med-route address{display:grid;gap:2px;font-style:normal;font-size:1.05rem;line-height:1.45}
+.med-route address strong{font-size:1.18rem}.med-route p{margin:1rem 0;color:#ded3bd;font-size:1rem;line-height:1.55}
+.med-route__actions{display:flex;flex-wrap:wrap;gap:8px}.med-route__actions a,.med-route__map-link{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 15px;border-radius:12px;font-weight:750;text-align:center;line-height:1.28}
+.med-route__primary{background:#fac253;color:#181109;border:1px solid #fac253}.med-route__primary:hover{background:#ffd879;color:#181109}
+.med-route__secondary{border:1px solid #896c3b;color:#ffda8d}.med-route__secondary:hover,.med-route__map-link:hover{background:#372b1a;color:#fff1d0}
+.med-route a:focus-visible{outline:2px solid #fff1ce;outline-offset:3px}.med-route .med-route__tip{margin-bottom:0}.med-route__tip a{text-decoration:underline;color:#ffce64;font-weight:700;white-space:nowrap}
+.med-route__map{display:flex;flex-direction:column;min-width:0;background:#231d13;border:1px solid #685330;border-radius:20px;overflow:hidden}
+.med-route__map iframe{display:block;flex:1;min-height:320px;width:100%;border:0}.med-route__map-link{border-radius:0;color:#ffda8d}
+@media(max-width:800px){.med-route__card{grid-template-columns:1fr}.med-route__map iframe{min-height:280px}}
+@media(max-width:520px){.med-route__card{border-radius:22px}.med-route__actions a{width:100%}.med-route__map iframe{min-height:250px}}
